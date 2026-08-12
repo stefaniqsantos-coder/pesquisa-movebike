@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <linl rel="icon" href="favicon-bike.svg" type="image/svg+xml"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com"> 
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fjalla+One&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>move bike - pesquisa</title>
+
+</head>
+<body>
+    <main>
+        <header>
+        <img src="img/logo-movebike-1x.png" alt="logo-movebike"/>
+        <h1>Pesquisa de Opinião</h1>
+    </header>
+
+    <section>
+        <form action="" method="get"
+            <!--DADOS PESSOAIS-->
+            <fieldset>
+
+                <legend> Dados Pessoais</legend>
+            
+                <label for="name">Nome</label>
+                <input id="name" type="text" name="userName">
+                <br>
+
+                <label for="userName">Idade</label>
+                <input type="number" name="userAge" min="12" max="100" required>
+                <br>
+
+                <label FOR="Birthdate"> Data de Nascimento</label>
+                <input type="date" name="Birthdate">
+                <br>
+
+                <label for="email"> Email</label>
+                <input type="email" name="useremail" required>
+                <br>
+
+                <label for="userPhone">Telefone</label>
+                <input type="tel" name="userPhone" pattern="[0,9]{11}" placeholder="DDD"+Número
+                <br>
+
+                <label for="userImage">upload de foto</label>
+                <input type="file" accept="image/*" name="userImage">
+                <br>
+        
+            </fieldset>
+
+                <legend>Perfil</legend>
+
+                <p>Gênero</p>
+
+                <input type="radio" name="userGender" value="Masculino">
+                <label for="userGender">Feminino</label>
+
+                <input type="radio" name="userGender" value="Feminino">
+                <label for="userGender">Feminino</label>
+
+                <input type="radio" name="userGender" value="notInformed">
+                <label for="userGender">Prefiro Não Informar</label>
+                <br>
+
+                <label for="maritalStatus">Estado Civil:</label>
+                <select name="maritalStatus">
+                    <option value="notInformed">--Selecione----</option>
+                    <option value="casado">Casado</option>
+                    <option value="solteiro">Solteiro</option>
+                    <option value="divorciado">Divorciado</option>
+                    <option value="uniaoestavel">União Estável</option>
+                </select>
+
+                <label for="userState">Estado:</label>
+                    <select name="userState">
+                    <option value="Acre"> Acre </option>
+                    <option value="Alagoas"> Alagoas </option>
+                    <option value="Amapa"> Amapá </option>
+                    <option value="Amazonas"> Amazonas </option>
+                    <option value="Bahia"> Bahia </option>
+                    <option value="Ceara"> Ceará </option>
+                    <option value="DistritoFederal"> Distrito Federal </option>
+                    <option value="EspiritoSanto"> Espirito Santo </option>
+                    <option value="Goias"> Goiás </option>
+                    <option value="Maranhao"> Maranhão </option>
+                    <option value="MatoGrossodoSul"> Mato Grosso do Sul </option>
+                    <option value="MatoGrosso"> Mato Grosso </option>
+                    <option value="MinasGerais"> Minas Gerais </option>
+                    <option value="Para"> Pará </option>
+                    <option value="Paraiba"> Paraíba </option>
+                    <option value="Parana"> Paraná </option>
+                    <option value="Pernambuco"> Pernambuco </option>
+                    <option value="Piaui"> Piauí </option>
+                    <option value="RiodeJaneiro "> Rio de Janeiro </option>
+                    <option value="RioGrandedoNorte "> Rio Grande do Norte </option>
+                    <option value="RioGrandedoSul"> Rio Grande do Sul </option>
+                    <option value="Rondonia"> Rondônia </option>
+                    <option value="Roraima"> Roraima </option>
+                    <option value="SantaCatarina"> Santa Catarina </option>
+                    <option value="SãoPaulo"> São Paulo </option>
+                    <option value="Sergipe"> Sergipe </option>
+                    <option value="Tocantins"> Tocantins </option>
+                    </select>
+    </form>
+    </section>
+    </main>
+
+
+</body>
+</html>
