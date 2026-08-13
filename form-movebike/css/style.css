@@ -1,0 +1,58 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*Estilo aplicado ao corpo do site*/
+
+body {
+    background-color: #f9f9f9;
+    font-family: "work sans"; sans-serif;
+}
+
+main {
+    width: 100%;
+    max-width: 700px;
+    margin:0 auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+h1{
+    font-family: "fjalla one", sans-serif;
+    font-size: 35px;
+}
+
+form {
+    background-color: #ffffff;
+    padding: 15px;
+    border: 1px, solid #cccccc;
+    margin-bottom: 100px;
+    border-radius: 10px;
+}
+
+fieldset{
+    padding: 15px;
+    border: 5px;
+    margin-bottom: 15px;
+}
+
+legend{
+    font-weight: bold;
+    font-size: 18px;
+    padding: 0 10px;
+}
+
+label{
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+p{
+    margin-bottom:  1px;
+    font-weight: bold;
+}
