@@ -13,11 +13,13 @@
 <body>
     <main>
         <header>
+            
         <img src="img/logo-movebike-1x.png" alt="logo-movebike"/>
         <h1>Pesquisa de Opinião</h1>
+    
     </header>
 
-    <section>
+    <fieldset>
         <form action="" method="get"
             <!--DADOS PESSOAIS-->
             <fieldset>
@@ -26,43 +28,45 @@
             
                 <label for="name">Nome</label>
                 <input id="name" type="text" name="userName">
-                <br>
+                <br><br>
 
                 <label for="userName">Idade</label>
                 <input type="number" name="userAge" min="12" max="100" required>
-                <br>
+                <br><br>
 
                 <label FOR="Birthdate"> Data de Nascimento</label>
                 <input type="date" name="Birthdate">
-                <br>
+                <br><br>
 
                 <label for="email"> Email</label>
                 <input type="email" name="useremail" required>
-                <br>
+                <br><br>
 
                 <label for="userPhone">Telefone</label>
                 <input type="tel" name="userPhone" pattern="[0,9]{11}" placeholder="DDD"+Número
-                <br>
+                <br><br>
 
                 <label for="userImage">upload de foto</label>
                 <input type="file" accept="image/*" name="userImage">
-                <br>
+                <br><br>
+
         
             </fieldset>
+            <fieldset>
 
                 <legend>Perfil</legend>
 
                 <p>Gênero</p>
 
                 <input type="radio" name="userGender" value="Masculino">
-                <label for="userGender">Feminino</label>
+                <label for="userGender">Masculino</label>
 
                 <input type="radio" name="userGender" value="Feminino">
                 <label for="userGender">Feminino</label>
 
                 <input type="radio" name="userGender" value="notInformed">
                 <label for="userGender">Prefiro Não Informar</label>
-                <br>
+                <br><br>
 
                 <label for="maritalStatus">Estado Civil:</label>
                 <select name="maritalStatus">
@@ -103,8 +107,79 @@
                     <option value="Sergipe"> Sergipe </option>
                     <option value="Tocantins"> Tocantins </option>
                     </select>
-    </form>
-    </section>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Hábitos</legend>
+                    
+                    <p>Rede Sociais</p>
+                    <input type="checkbox" nome="social" value="instagram"/>
+                    <label for="social">instagram</label>
+                    <br>
+                    
+                    <input type="checkbox" nome="social" value="facebook"/>
+                    <label for="social">facebook</label>
+                    <br>
+                    
+                    <input type="checkbox" nome="social" value="x"/>
+                    <label for="social">x</label>
+                    <br>
+                    
+                    <input type="checkbox" nome="social" value="Linkedin"/>
+                    <label for="social">linkedin</label>
+                    <br>
+
+                    <label for="bikes">Tipo de Bike</label>
+                    <input list="bikestypes" name="bikes" type="text">
+                    <datalist id="bikestypes">
+                        <option value="Urbana">
+                        <option value="Mountain Bike">
+                        <option value="Perfomance">
+                        <option value="EBIKE">
+                    </datalist>
+                    <br>
+                    
+                    <label for="favoriteColor">Cor Favorita:</label>
+                    <input type="color" name="favoriteColor"
+
+                </fieldset>
+
+                <fieldset>
+                    <legend> Opinião</legend>
+                    <p>O que você acha da qualidade do nosso serviço?</p>
+
+                    <input type="radio" name="userOpinion" value="boa"
+                    <label for="userOpinion">Boa</label>
+
+                    <input type="radio" name="userOpinion" value="ótima"
+                    <label for="userOpinion">Ótima</label>
+
+                    <input type="radio" name="userOpinion" value="regular"
+                    <label for="userOpinion">Regular</label>
+
+                    <input type="radio" name="userOpinion" value="ruim"
+                    <label for="userOpinion">Ruim</label>
+                    <br><br>
+                
+                <p>Deseja sugerir algo?</p>
+                <textarea name="usercomment" placeholder="Digite aqui..."></textarea>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Confirmações</legend>
+
+                    <input type="checkbox" name="userLGPD" id="userLGPDTerm" value="accepted" required>
+                    <label for="userLGPDTerm">Eu aceito participar da pesquisa.</label><br>
+
+                    <input type="checkbox" name="userResult" id="getResult" value="accepted">
+                    <label for="getResult">Desejo receber o resultado por email.</label><br>
+                </fieldset>
+                    
+                <button type="submit">Enviar</button>
+                <button type="reset">Limpar</button>
+            
+            </form>
+        </section>
     </main>
 
 
